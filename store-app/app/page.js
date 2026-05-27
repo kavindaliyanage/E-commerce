@@ -2,6 +2,6 @@
 
 export default function Home() {
   return (
-    <div>Welcome</div>
+    <div>Welcome bookstore</div>
   );
 }
